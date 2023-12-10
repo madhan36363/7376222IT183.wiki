@@ -59,7 +59,8 @@ EXPRES.JS
 =>copy the link and past it in web browser
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/2ff3c731-94d1-4d15-9125-86e3b102bb4a)
 
-GIT DOWNLOAD 
+GIT DOWNLOAD AND USES 
+
 =>Installation of GIT
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/54079bcf-310d-435e-9081-299da85b9122)
 
