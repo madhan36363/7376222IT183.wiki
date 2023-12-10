@@ -43,9 +43,13 @@ Edit your name in (appcomponent.html) file
 
 EXPRES.JS
 =>Run this command  (npm init) in expressjs file terminal
+
 =>Run this command  (npm install express --save) in expressjs file terminal
+
 =>provide port number using (http://localhost:3000/)
+
 =>Delete all (node_modules) in that file
+
 =>Create (index.js) file in expressjs folder and write this code
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/bd50b947-6fff-4e96-ba6f-5fa260997c93)
 =>To run this file type (npm install) and (node <file name >)
