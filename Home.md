@@ -52,8 +52,10 @@ EXPRES.JS
 
 =>Create (index.js) file in expressjs folder and write this code
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/bd50b947-6fff-4e96-ba6f-5fa260997c93)
+
 =>To run this file type (npm install) and (node <file name >)
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/f9c15944-ddd4-433a-8c66-7316ff776451)
+
 =>copy the link and past it in web browser
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/2ff3c731-94d1-4d15-9125-86e3b102bb4a)
 
