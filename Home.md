@@ -37,10 +37,11 @@ Create a folder name (2_angular) and install this command
 =>Final image 
 ![Screenshot 2023-12-10 151432](https://github.com/madhan36363/7376222IT183/assets/132773145/60f2608e-1800-45e6-8148-b8cb3649e120)
 
-MONGO DB
 
 
 GIT DOWNLOAD 
+Installation of GIT
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/54079bcf-310d-435e-9081-299da85b9122)
 
 Checking whether the git is download or not
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/da0fe417-7cd1-42d6-92ab-51e2f0457209)
