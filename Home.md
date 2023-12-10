@@ -20,6 +20,27 @@ Run the file using this command (node <file name>)
 Your output is shown in web browser when you past port number in browser
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/fb0fdd42-88b2-49fe-ab78-5fd51eb45342)
 
+ANGULAR:
+Create a folder name (2_angular) and install this command 
+=>npm install -g @angular/cli
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/0f4ae210-8014-4c9e-9a91-77dc92232721)
+
+=>ng version
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/511d2731-75c0-4b57-b90d-a5cb043c6610)
+
+=>ng new <file name(any name)>
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/ab668a09-aa2e-4de8-996c-afaed30d4841)
+
+=>cd <file name>(what you created before this command).
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/742b46c4-114a-461c-9e34-34837b77237d)
+
+=>Final image 
+![Screenshot 2023-12-10 151432](https://github.com/madhan36363/7376222IT183/assets/132773145/60f2608e-1800-45e6-8148-b8cb3649e120)
+
+MONGO DB
+
+
+
 
 
  
