@@ -40,6 +40,11 @@ Create a folder name (2_angular) and install this command
 MONGO DB
 
 
+GIT DOWNLOAD 
+
+Checking whether the git is download or not
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/da0fe417-7cd1-42d6-92ab-51e2f0457209)
+
 
 
 
