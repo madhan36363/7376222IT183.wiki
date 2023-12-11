@@ -64,6 +64,8 @@ Edit your name in (appcomponent.html) file
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/2ff3c731-94d1-4d15-9125-86e3b102bb4a)
 
 ***
+ASSIGNMENT 2:
+=>Create a new diretory 
 
 # GIT DOWNLOAD AND USES 
 
