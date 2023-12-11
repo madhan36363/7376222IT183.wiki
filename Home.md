@@ -117,6 +117,13 @@ ASSIGNMENT 2:
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/50428ffb-f57b-4517-931e-0ac4febb205e)
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/8ea8c307-6804-4a28-b590-ce5d0ece7b6a)
 
+=>Run `postman` application to GET your info type your localhost ID `localhost:8080` click send 
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/717b3ea7-c5c2-450b-9978-e54dcf0873bb)
+
+=>To post any info in postman to mongodb use POST and `localhost:8080/api/tutorials`
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/6648ac8b-ad62-454b-bb39-34bd665ae3a6)
+
+
 
  
 
