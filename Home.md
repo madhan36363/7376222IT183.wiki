@@ -109,6 +109,7 @@ ASSIGNMENT 2:
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/fd52d18a-0c93-4f8d-9cac-921acab45861)
 
 =>File must be in this hierarchy
+
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/3ae5fd8b-de08-4d9a-949a-fbabee838e2b)
 
 =>create `db.config.js` in config file,`tutorial.controllre.js` in controller file,`index.js` and  `tutorial.model.js` in model file 
