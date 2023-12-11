@@ -87,3 +87,15 @@ Edit your name in (appcomponent.html) file
 =>Click Connect in Mongodb Compass
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/ce0c3a67-3ba6-4651-98fd-3516d0a18a95)
 
+=>Open shell in Mongodb
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/d2511b32-98cf-4d77-8b94-cbb029e3beee)
+
+=>Type `use<file name>`in terminal
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/90880675-191f-4037-b80c-1d6c28fcb462)
+
+=>Type this command in terminaml:`db.first_collection_7376222IT183.insertOne({name:"<any name>",Reg_number:"<any name>"});`
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/003c2a7b-dd90-4785-ad1f-16d05b69a783)
+
+=>Type this command in terminal `db.first_colletion_<file name>.find();`
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/e9fcbb2d-00c1-428e-af0b-fc3bed33bfbf)
+
