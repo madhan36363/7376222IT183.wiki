@@ -102,6 +102,18 @@ ASSIGNMENT 2:
 
 
 ***
+NODJS-EXPRESS-MONGODB
+=>create the file -config/controllers/models/routes
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/fd52d18a-0c93-4f8d-9cac-921acab45861)
+
+=>create `db.config.js` in config file,`tutorial.controllre.js` in controller file,`index.js` and  `tutorial.model.js` in model file 
+=> create `tutorial.routes.js` in route file 
+=>connection to data base by running `server.js` file 
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/50428ffb-f57b-4517-931e-0ac4febb205e)
+
+ 
+
+***
 # GIT DOWNLOAD AND USES 
 
 =>Installation of GIT
