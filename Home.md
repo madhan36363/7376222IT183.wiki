@@ -99,3 +99,9 @@ Edit your name in (appcomponent.html) file
 =>Type this command in terminal `db.first_colletion_<file name>.find();`
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/e9fcbb2d-00c1-428e-af0b-fc3bed33bfbf)
 
+
+***
+# POSTMAN APPLICATION
+=>Download the application and login your account in postman.
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/4a33d165-0bd1-458b-922e-7a3caafe0074)
+
