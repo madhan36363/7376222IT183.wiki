@@ -112,6 +112,8 @@ ASSIGNMENT 2:
 => create `tutorial.routes.js` in route file 
 =>connection to data base by running `server.js` file 
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/50428ffb-f57b-4517-931e-0ac4febb205e)
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/8ea8c307-6804-4a28-b590-ce5d0ece7b6a)
+
 
  
 
