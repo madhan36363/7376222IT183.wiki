@@ -83,3 +83,7 @@ Edit your name in (appcomponent.html) file
 
 =>Mongodb Compass
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/b3f95a13-55b4-4bfb-9de0-b6a6c8654964)
+
+=>Click Connect in Mongodb Compass
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/ce0c3a67-3ba6-4651-98fd-3516d0a18a95)
+
