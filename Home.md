@@ -24,16 +24,16 @@ Welcome to the 7376222IT183 wiki!
 
 # ANGULAR:
 Create a folder name (2_angular) and install this command 
-=>npm install -g @angular/cli
+=>`npm install -g @angular/cli`
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/0f4ae210-8014-4c9e-9a91-77dc92232721)
 
-=>ng version
+=>`ng version`
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/511d2731-75c0-4b57-b90d-a5cb043c6610)
 
-=>ng new <file name(any name)>
+=>`ng new <file name(any name)>`
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/ab668a09-aa2e-4de8-996c-afaed30d4841)
 
-=>cd <file name>(what you created before this command).
+=>`cd <file name>`(what you created before this command).
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/742b46c4-114a-461c-9e34-34837b77237d)
 
 Edit your name in (appcomponent.html) file 
@@ -46,18 +46,18 @@ Edit your name in (appcomponent.html) file
 ***
 
 # EXPRES.JS
-=>Run this command  (npm init) in expressjs file terminal
+=>Run this command  (`npm init`) in expressjs file terminal
 
-=>Run this command  (npm install express --save) in expressjs file terminal
+=>Run this command  (`npm install express --save`) in expressjs file terminal
 
-=>provide port number using (http://localhost:3000/)
+=>provide port number using (`http://localhost:3000/`)
 
 =>Delete all (node_modules) in that file
 
 =>Create (index.js) file in expressjs folder and write this code
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/bd50b947-6fff-4e96-ba6f-5fa260997c93)
 
-=>To run this file type (npm install) and (node <file name >)
+=>To run this file type (`npm install`) and (`node <file name >`)
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/f9c15944-ddd4-433a-8c66-7316ff776451)
 
 =>copy the link and past it in web browser
