@@ -102,8 +102,10 @@ ASSIGNMENT 2:
 
 
 ***
-NODJS-EXPRESS-MONGODB
+# NODJS-EXPRESS-MONGODB
+
 =>create the file -config/controllers/models/routes
+
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/fd52d18a-0c93-4f8d-9cac-921acab45861)
 
 =>create `db.config.js` in config file,`tutorial.controllre.js` in controller file,`index.js` and  `tutorial.model.js` in model file 
