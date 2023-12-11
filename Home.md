@@ -1,5 +1,5 @@
 Welcome to the 7376222IT183 wiki!
-
+# # NODE JS
 =>Install the latest verson Node.js in your system.
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/0b28899b-be78-46d2-9b8a-5877fbdba58d)
  
@@ -20,7 +20,9 @@ Welcome to the 7376222IT183 wiki!
 =>Your output is shown in web browser when you past port number in browser
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/fb0fdd42-88b2-49fe-ab78-5fd51eb45342)
 
-ANGULAR:
+***
+
+# ANGULAR:
 Create a folder name (2_angular) and install this command 
 =>npm install -g @angular/cli
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/0f4ae210-8014-4c9e-9a91-77dc92232721)
@@ -41,7 +43,9 @@ Edit your name in (appcomponent.html) file
 ![Screenshot 2023-12-10 151432](https://github.com/madhan36363/7376222IT183/assets/132773145/60f2608e-1800-45e6-8148-b8cb3649e120)
 
 
-EXPRES.JS
+***
+
+# EXPRES.JS
 =>Run this command  (npm init) in expressjs file terminal
 
 =>Run this command  (npm install express --save) in expressjs file terminal
@@ -59,7 +63,9 @@ EXPRES.JS
 =>copy the link and past it in web browser
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/2ff3c731-94d1-4d15-9125-86e3b102bb4a)
 
-GIT DOWNLOAD AND USES 
+***
+
+# GIT DOWNLOAD AND USES 
 
 =>Installation of GIT
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/54079bcf-310d-435e-9081-299da85b9122)
@@ -68,6 +74,11 @@ GIT DOWNLOAD AND USES
 ![image](https://github.com/madhan36363/7376222IT183/assets/132773145/da0fe417-7cd1-42d6-92ab-51e2f0457209)
 
 
+***
 
+# # MONGODB 
+=>Installation of Mongodb
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/0c6f34b3-d63e-4e0a-a478-b4194278ac2f)
 
- 
+=>Mongodb Compass
+![image](https://github.com/madhan36363/7376222IT183/assets/132773145/b3f95a13-55b4-4bfb-9de0-b6a6c8654964)
